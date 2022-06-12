@@ -2,13 +2,13 @@
 Healthy, tasty, full of nutrition, easy to carry, it's easy to go nuts crazy. Dried fruits are not just delicacies, they are powerhouses of nutrition.
 Full of proteins, essential fatty acids, antioxidants and minerals, these are small factories of good health. Since most of the water is extracted from dried fruits, their nutrients are condensed into small packets. But if you are watching your weight, dried fruits should be consumed in moderation, as they are also rich in nutrients, sugars and therefore calories. Limit the intake to about 20 grams in total of mixed nuts and dried fruits and avoid snacking directly from a bag. It leads to overeating.
 ![](https://cdn.trend.az/2017/10/27/fruit_261017.jpg)
-ALMOND
+## ALMOND
 Can a high-fat food be good for you? Almonds perfectly defy this oxymoron. It is rich in monounsaturated fatty acids that have a protective function of the heart and are excellent for brain and skin health. Almonds are also rich in vitamin E, magnesium and potassium, all of which go hand in hand to maintain normal blood pressure, improve blood circulation and maintain healthy heart function. Trace minerals like copper and manganese found in almonds have been added to your health quotient. Both copper and manganese are needed in very small quantities, but they have an important role to play. Eat in small quantities (4-7 pieces) daily to get a full entourage of health benefits.
-NUT
+## NUT
 The outer shell of the shelled nut, the white, flaky and sometimes waxy part, has a bitter taste. But resist the temptation to take it off. Research shows that 90 percent of antioxidants, including phenolic acids, tannins and flavonoids, are found in the skin.Walnuts are excellent sources of vitamin E in a form that is unusual to find gamma-tocopherol. It has an important cardio-protective role. Along with great taste and health benefits, they are sources of monounsaturated fats and Omega-3 fatty acids. Add them to salads, desserts or just stir them daily (3-4 halves).
-DATES
+## DATES
 Incredibly delicious, dates are one of the most popular fruits, packed with an impressive list of essential nutrients, vitamins and minerals, necessary for normal human growth, wear and general well-being. Rich in fructose and dextrose, dates provide simple sugars easily and are a good way to start the day and reactivate the body's metabolism. Enjoy 1-2 medium dates a day. Overindulgence can turn the tables.
-PISTACHIO
+## PISTACHIO
 A symbol of well-being, strength and robust health, pistachios are the evergreen nuts that no one can resist. Pistachios contain more protein compared to other nuts such as almonds, cashews, hazelnuts, pecans and walnuts; the fat content is the lowest among them. They are rich in oleic acid, carotenes and vitamin E. However, salty counterparts negate the health quotient. Limit the amounts to no more than 20 grams a day.
 [https://grandornuts.com/](https://grandornuts.com/)
 
